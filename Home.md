@@ -33,6 +33,9 @@ He will press the *Generate* button with the *Side Cutter* icon and all the draw
 Then maybe you should help program it. Start by compiling the source on your pc. Read the *doc* folder on how to compile.
 It's not ready yet, but you should compile it contribute to the project. Read the *doc* folder on how to compile for MacOS or MS Windows.
 
+
+***
+
 # Milestones
 
 | Date             	| Tag          | Milestone Achieved          	                                                                                   |
@@ -59,21 +62,25 @@ It's not ready yet, but you should compile it contribute to the project. Read th
 | 4 Jun 2022        |              | Define a donation request *doc/Amazing-tips-to-ask-for-donations.md* without loss of functionality in the free software |
 | 5 Jun 2022        | v1.5         | Create *Side Cutters Project* - auto-generate electrical drawing by pressing the *Side Cutters* button          | 
 
+
+***
+
+
 ## Version
 
 A version is defined as 
 `va.b` 
 
-where a is the OS supported
-0 = {MS windows x86} 
-1 = {MS windows x86, MacOS} 
-2 = {MS windows x86, MacOS, Ubuntu} 
+where a is the OS supported 
+0. {MS windows x86} 
+1. {MS windows x86, MacOS} 
+2. {MS windows x86, MacOS, Ubuntu} 
 ..
-10 = {MS windows x86, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1), Irix, AIX}
+10. {MS windows x86, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1), Irix, AIX}
 
 where b is the functionality that is tested OKAY on all operating systems defined in a
-1 = Draw all defined objects on display *doc/Drawobjects.md*         
-2 = Draw all objects on Pdf surface      
-3 = Import Dxf drawing
-4 = Add drawing templates for all defined rail-mounted electric devices *doc/Drawdevices.md*              
-5 = Create *Side Cutters Project* - auto-generate electrical drawing by pressing the *Side Cutters* button  
+1. Draw all defined objects on display *doc/Drawobjects.md*         
+2. Draw all objects on Pdf surface      
+3. Import Dxf drawing
+4. Add drawing templates for all defined rail-mounted electric devices *doc/Drawdevices.md*              
+5. Create *Side Cutters Project* - auto-generate electrical drawing by pressing the *Side Cutters* button  
