@@ -72,7 +72,6 @@ A version is defined as
 `va.b` 
 
 where a is the OS supported 
-0. {MS windows x86} 
 1. {MS windows x86, MacOS} 
 2. {MS windows x86, MacOS, Ubuntu} 
 ..
