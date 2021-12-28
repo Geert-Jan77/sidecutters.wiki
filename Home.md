@@ -9,8 +9,6 @@ _"The millimetre you see is the millimetre you get"_
 # Side Cutters 
 CAD Software
                                                                                                                                                    
-<img src="/rsc/icon.png" alt="a screenshot of the program so far"/>   
-
 **Free CAD Software**
 
 *The millimetre you see is the millimetre you get*                                     
@@ -35,5 +33,5 @@ He will press the *Generate* button with the *Side Cutter* icon and all the draw
 Then maybe you should help program it. Start by compiling the source on your pc. Read the *doc* folder on how to compile.
 It's not ready yet, but you should compile it contribute to the project. Read the *doc* folder on how to compile for MacOS or MS Windows.
 
-<img src="/doc/pica10a.png" alt="a screenshot of the program so far" width="50%"/><img src="/doc/pica11a.png" alt="a screenshot of the program so far" width="50%"/>
+
 
