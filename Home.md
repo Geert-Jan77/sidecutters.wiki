@@ -73,15 +73,13 @@ A version is defined as
 
 where a is the OS supported 
 1. {MS windows x64, MacOS} 
-2. {MS windows x64, MacOS, Ubuntu} 
-3. {MS windows x64, MacOS, Ubuntu, Solaris}
-4. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD}
-5. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD}
-6. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD}
-7. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX}
-8. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1)}
-9. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1), Irix}
-10. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1), Irix, AIX}
+2. {MS windows x64, MacOS, Linux} 
+3. {MS windows x64, MacOS, Linux, FreeBSD}
+4. {MS windows x64, MacOS, Linux, FreeBSD, OpenBSD}
+5. {MS windows x64, MacOS, Linux, FreeBSD, OpenBSD, NetBSD}
+6. {MS windows x64, MacOS, Linux, FreeBSD, OpenBSD, NetBSD, AIX}
+7. {MS windows x64, MacOS, Linux, FreeBSD, OpenBSD, NetBSD, AIX, Solaris}
+8. {MS windows x64, MacOS, Linux, FreeBSD, OpenBSD, NetBSD, AIX, Solaris, HP-UX}
 
 where b is the functionality that is tested OKAY on all operating systems defined in a
 1. Draw all defined objects on display *doc/Drawobjects.md*         
