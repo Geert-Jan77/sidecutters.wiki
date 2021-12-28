@@ -72,10 +72,16 @@ A version is defined as
 `va.b` 
 
 where a is the OS supported 
-1. {MS windows x86, MacOS} 
-2. {MS windows x86, MacOS, Ubuntu} 
-..
-10. {MS windows x86, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1), Irix, AIX}
+1. {MS windows x64, MacOS} 
+2. {MS windows x64, MacOS, Ubuntu} 
+3. {MS windows x64, MacOS, Ubuntu, Solaris}
+4. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD}
+5. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD}
+6. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD}
+7. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX}
+8. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1)}
+9. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1), Irix}
+10. {MS windows x64, MacOS, Ubuntu, Solaris, FreeBSD, NetBSD, OpenBSD, HP-UX, Tru64 UNIX (formerly DEC OSF1), Irix, AIX}
 
 where b is the functionality that is tested OKAY on all operating systems defined in a
 1. Draw all defined objects on display *doc/Drawobjects.md*         
