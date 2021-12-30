@@ -6,7 +6,7 @@ _"The millimetre you see is the millimetre you get"_
 
 ![Screenshot](https://github.com/Geert-Jan77/sidecutters/blob/main/doc/pica11d.png)
 
- [README.md](https://geert-jan77.github.io/sidecutters/README.md) 
+ [README.md](https://github.com/Geert-Jan77/sidecutters/blob/main/README.md) 
                                                                                        
 # Side Cutters 
 CAD Software
