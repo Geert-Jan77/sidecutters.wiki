@@ -52,7 +52,7 @@ It's not ready yet, but you should compile it and contribute to the project. Rea
 | 7 Februari 2022   | Milestone-7  | Add *letter* paper size                                                                                         |
 | 14 Februari 2022  | Milestone-8  | Add windows start menu folder                                                                                   |
 | 21 Februari 2022  | Milestone-9  | Install app to appfolder                                                                                        |
-| 7 March 2022      | v1.1         | Draw all defined objects on display *doc/Drawobjects.md*                                                        |
+| 7 March 2022      | v1.1         | Draw all defined objects on display *doc/Drawobjects.md*   [*doc/Drawobjects.md*](https://github.com/Geert-Jan77/sidecutters/blob/main/doc/Drawobjects.md)                                                     |
 | 14 March 2022     | Milestone-10 | Show the Graphical user interface scaled on all known monitor sizes, menu and tooltips use the same font        |
 | 21 March 2022     | v1.2         | Draw all objects on Pdf surface                                                                                 |
 | 7 April 2022      | v1.3         | Import Dxf drawing and add pages to user interface                                                              |
