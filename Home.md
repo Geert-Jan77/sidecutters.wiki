@@ -90,4 +90,4 @@ A version is fully debugged and tested, defined as `va.b` where `a` is the OS su
 5. Create *Side Cutters Project* - auto-generate electrical drawing by pressing the *Side Cutters* button 
 6. Display the app in a webbrowser. Android and iOS platforms can use a server running Side Cutters online. 
 
- [Form](https://geert-jan77.github.io/sidecutters/doc/version.html) 
+ [Form](https://geert-jan77.github.io/sidecutters/doc/form.html) 
